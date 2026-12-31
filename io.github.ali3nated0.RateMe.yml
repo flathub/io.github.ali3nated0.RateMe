@@ -45,8 +45,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/ALi3naTEd0/RateMe.git
-        tag: v2.0.3-1
-        commit: 5671e63c202b131b8f800ef740765beb468f6eab
+        tag: v2.0.4-1
+        commit: 3e6f4f6c287df9f34a6e3df5c1856eb887a41ced
       - generated/sources/pubspec.json
     modules:
       - generated/modules/flutter-sdk-3.47.2.json
